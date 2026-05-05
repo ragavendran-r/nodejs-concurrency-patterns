@@ -1,0 +1,16 @@
+{
+  "name": "nodejs-concurrency-patterns",
+  "version": "1.0.0",
+  "description": "Demonstrates three approaches to concurrency and I/O in Node.js: worker threads, setImmediate chunking, and streams",
+  "main": "src/main.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/main.js",
+    "blocking": "node src/blocking-comparison.js",
+    "stream": "node src/stream-demo.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
